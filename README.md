@@ -42,4 +42,8 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
+## Database
+|  |
+| ------- |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
