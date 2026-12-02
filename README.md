@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
@@ -18,6 +19,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Backtracking
 |  |
 | ------- |
@@ -49,4 +51,16 @@
 | [0596-classes-with-at-least-5-students](https://github.com/apsingh45/leetcode-solutions/tree/master/0596-classes-with-at-least-5-students) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/apsingh45/leetcode-solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1193-monthly-transactions-i](https://github.com/apsingh45/leetcode-solutions/tree/master/1193-monthly-transactions-i) |
+## Math
+|  |
+| ------- |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
+## Binary Search
+|  |
+| ------- |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 <!---LeetCode Topics End-->
