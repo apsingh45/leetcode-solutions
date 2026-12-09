@@ -9,6 +9,7 @@
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/apsingh45/leetcode-solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/apsingh45/leetcode-solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 ## Hash Table
@@ -17,6 +18,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Design
 |  |
 | ------- |
@@ -27,6 +29,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/apsingh45/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/apsingh45/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
@@ -122,4 +125,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
