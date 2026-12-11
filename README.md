@@ -6,6 +6,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0334-increasing-triplet-subsequence](https://github.com/apsingh45/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
@@ -21,6 +22,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -99,6 +101,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/apsingh45/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
@@ -152,6 +155,7 @@
 |  |
 | ------- |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
+| [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 ## Binary Tree
 |  |
 | ------- |
@@ -159,6 +163,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
