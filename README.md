@@ -7,6 +7,7 @@
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0334-increasing-triplet-subsequence](https://github.com/apsingh45/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
+| [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -90,9 +91,11 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 ## Depth-First Search
 |  |
 | ------- |
+| [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/apsingh45/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
 ## Graph Theory
 |  |
@@ -150,5 +153,10 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
+## Union-Find
+|  |
+| ------- |
+| [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
