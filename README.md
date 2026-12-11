@@ -11,6 +11,7 @@
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -25,6 +26,7 @@
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Design
@@ -105,6 +107,7 @@
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/apsingh45/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 ## Graph Theory
 |  |
