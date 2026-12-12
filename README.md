@@ -111,6 +111,7 @@
 | ------- |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
+| [0951-flip-equivalent-binary-trees](https://github.com/apsingh45/leetcode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
@@ -169,6 +170,7 @@
 | ------- |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
+| [0951-flip-equivalent-binary-trees](https://github.com/apsingh45/leetcode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
+| [0951-flip-equivalent-binary-trees](https://github.com/apsingh45/leetcode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
