@@ -30,6 +30,7 @@
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 ## String
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1192-critical-connections-in-a-network](https://github.com/apsingh45/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
+| [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
@@ -179,6 +182,7 @@
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
+| [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 ## Binary Tree
 |  |
 | ------- |
