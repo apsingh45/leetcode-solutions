@@ -18,6 +18,7 @@
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/apsingh45/leetcode-solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/apsingh45/leetcode-solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -112,6 +113,7 @@
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -127,6 +129,7 @@
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Graph Theory
 |  |
 | ------- |
@@ -199,12 +202,14 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Union-Find
 |  |
 | ------- |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## DP on Trees
 |  |
 | ------- |
