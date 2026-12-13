@@ -6,6 +6,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0334-increasing-triplet-subsequence](https://github.com/apsingh45/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [3884-first-matching-character-from-both-ends](https://github.com/apsingh45/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
@@ -104,6 +107,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Dynamic Programming
 |  |
@@ -242,5 +246,10 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+## Sliding Window
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 <!---LeetCode Topics End-->
