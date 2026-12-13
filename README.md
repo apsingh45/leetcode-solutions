@@ -49,6 +49,7 @@
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1844-replace-all-digits-with-characters](https://github.com/apsingh45/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/apsingh45/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
