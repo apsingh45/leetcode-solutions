@@ -38,9 +38,7 @@ public:
                     i++;
                     count = (count + 1) % MOD;
                 }
-                cout << count << " ";
                 long long x = ((1LL * (count)*(count+1))/2) % MOD;
-                cout << x << endl;
                 ans = (ans + x) % MOD;
             }
         }
