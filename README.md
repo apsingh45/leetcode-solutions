@@ -53,6 +53,7 @@
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/apsingh45/leetcode-solutions/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1844-replace-all-digits-with-characters](https://github.com/apsingh45/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/apsingh45/leetcode-solutions/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/apsingh45/leetcode-solutions/tree/master/1513-number-of-substrings-with-only-1s) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/apsingh45/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
