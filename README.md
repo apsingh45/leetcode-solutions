@@ -10,6 +10,7 @@
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
+| [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
@@ -162,12 +163,14 @@
 |  |
 | ------- |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
+| [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/apsingh45/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
+| [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
