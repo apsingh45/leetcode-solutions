@@ -18,6 +18,7 @@
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/apsingh45/leetcode-solutions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/apsingh45/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -116,6 +117,7 @@
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/apsingh45/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/apsingh45/leetcode-solutions/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Matrix
 |  |
 | ------- |
@@ -187,6 +189,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/apsingh45/leetcode-solutions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 ## String Matching
 |  |
