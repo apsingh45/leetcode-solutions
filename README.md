@@ -7,6 +7,7 @@
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0334-increasing-triplet-subsequence](https://github.com/apsingh45/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0417-pacific-atlantic-water-flow](https://github.com/apsingh45/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0518-coin-change-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
@@ -122,6 +123,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0518-coin-change-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0968-binary-tree-cameras](https://github.com/apsingh45/leetcode-solutions/tree/master/0968-binary-tree-cameras) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/apsingh45/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -291,4 +293,12 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
