@@ -16,6 +16,7 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
+| [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
@@ -152,6 +153,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/apsingh45/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/apsingh45/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -229,6 +231,7 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/apsingh45/leetcode-solutions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2256-minimum-average-difference](https://github.com/apsingh45/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/apsingh45/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
