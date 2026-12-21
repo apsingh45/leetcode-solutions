@@ -81,6 +81,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/apsingh45/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 |  |
 | ------- |
 | [0417-pacific-atlantic-water-flow](https://github.com/apsingh45/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
@@ -319,4 +321,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/apsingh45/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
