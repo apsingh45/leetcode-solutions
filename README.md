@@ -31,6 +31,7 @@
 | [2301-match-substring-after-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/apsingh45/leetcode-solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/apsingh45/leetcode-solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/apsingh45/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -200,6 +201,7 @@
 | [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
@@ -292,6 +294,7 @@
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+| [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Sliding Window
 |  |
 | ------- |
