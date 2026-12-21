@@ -18,6 +18,7 @@
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
@@ -54,6 +55,7 @@
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## String
 |  |
 | ------- |
@@ -82,6 +84,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/apsingh45/leetcode-solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Two Pointers
 |  |
 | ------- |
@@ -325,4 +328,13 @@
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+## Queue
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+## Data Stream
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
