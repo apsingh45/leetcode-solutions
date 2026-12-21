@@ -21,6 +21,7 @@
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/apsingh45/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -155,6 +156,7 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+| [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/apsingh45/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/apsingh45/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
@@ -267,6 +269,7 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+| [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/apsingh45/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
