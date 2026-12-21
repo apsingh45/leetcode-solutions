@@ -17,6 +17,7 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1110-delete-nodes-and-return-forest](https://github.com/apsingh45/leetcode-solutions/tree/master/1110-delete-nodes-and-return-forest) |
+| [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -157,6 +158,7 @@
 | [0542-01-matrix](https://github.com/apsingh45/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
@@ -211,6 +213,7 @@
 | ------- |
 | [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
