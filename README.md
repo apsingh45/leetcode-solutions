@@ -22,6 +22,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+| [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
@@ -161,6 +162,7 @@
 | [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
+| [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/apsingh45/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -214,6 +216,7 @@
 | [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
+| [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
