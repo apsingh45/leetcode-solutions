@@ -78,6 +78,7 @@
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1108-defanging-an-ip-address](https://github.com/apsingh45/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/apsingh45/leetcode-solutions/tree/master/1513-number-of-substrings-with-only-1s) |
+| [1678-goal-parser-interpretation](https://github.com/apsingh45/leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
 | [1844-replace-all-digits-with-characters](https://github.com/apsingh45/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/apsingh45/leetcode-solutions/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
