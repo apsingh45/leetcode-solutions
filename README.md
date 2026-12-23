@@ -21,6 +21,7 @@
 | [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 | [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
@@ -163,6 +164,7 @@
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1314-matrix-block-sum](https://github.com/apsingh45/leetcode-solutions/tree/master/1314-matrix-block-sum) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
@@ -196,6 +198,7 @@
 | ------- |
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [1192-critical-connections-in-a-network](https://github.com/apsingh45/leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -281,6 +284,7 @@
 | [0827-making-a-large-island](https://github.com/apsingh45/leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [1020-number-of-enclaves](https://github.com/apsingh45/leetcode-solutions/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1765-map-of-highest-peak](https://github.com/apsingh45/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1905-count-sub-islands](https://github.com/apsingh45/leetcode-solutions/tree/master/1905-count-sub-islands) |
@@ -320,6 +324,7 @@
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Sliding Window
 |  |
@@ -334,10 +339,12 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/apsingh45/leetcode-solutions/tree/master/0743-network-delay-time) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -367,4 +374,8 @@
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
+## 0-1 BFS
+|  |
+| ------- |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 <!---LeetCode Topics End-->
