@@ -40,6 +40,7 @@
 | [2428-maximum-sum-of-an-hourglass](https://github.com/apsingh45/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/apsingh45/leetcode-solutions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [2974-minimum-number-game](https://github.com/apsingh45/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/apsingh45/leetcode-solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -124,6 +125,7 @@
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/apsingh45/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2974-minimum-number-game](https://github.com/apsingh45/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/apsingh45/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Merge Sort
 |  |
@@ -230,6 +232,7 @@
 | [1222-queens-that-can-attack-the-king](https://github.com/apsingh45/leetcode-solutions/tree/master/1222-queens-that-can-attack-the-king) |
 | [1706-where-will-the-ball-fall](https://github.com/apsingh45/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [2295-replace-elements-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/apsingh45/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/apsingh45/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -334,6 +337,7 @@
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/apsingh45/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [2974-minimum-number-game](https://github.com/apsingh45/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Sliding Window
 |  |
