@@ -142,6 +142,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/apsingh45/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/apsingh45/leetcode-solutions/tree/master/1513-number-of-substrings-with-only-1s) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/apsingh45/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -391,4 +392,8 @@
 |  |
 | ------- |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/apsingh45/leetcode-solutions/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/apsingh45/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
