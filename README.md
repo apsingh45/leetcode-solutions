@@ -68,6 +68,7 @@
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/apsingh45/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
@@ -222,6 +223,7 @@
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/apsingh45/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0946-validate-stack-sequences](https://github.com/apsingh45/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
@@ -385,6 +387,7 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/apsingh45/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [1670-design-front-middle-back-queue](https://github.com/apsingh45/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Data Stream
 |  |
