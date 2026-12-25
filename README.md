@@ -56,6 +56,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/apsingh45/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
+| [0763-partition-labels](https://github.com/apsingh45/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/apsingh45/leetcode-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1096-brace-expansion-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
@@ -81,6 +82,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/apsingh45/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
+| [0763-partition-labels](https://github.com/apsingh45/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0953-verifying-an-alien-dictionary](https://github.com/apsingh45/leetcode-solutions/tree/master/0953-verifying-an-alien-dictionary) |
@@ -116,6 +118,7 @@
 | [0027-remove-element](https://github.com/apsingh45/leetcode-solutions/tree/master/0027-remove-element) |
 | [0148-sort-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0148-sort-list) |
 | [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
+| [0763-partition-labels](https://github.com/apsingh45/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/apsingh45/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/apsingh45/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
@@ -254,6 +257,7 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/apsingh45/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0763-partition-labels](https://github.com/apsingh45/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/apsingh45/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/apsingh45/leetcode-solutions/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/apsingh45/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
