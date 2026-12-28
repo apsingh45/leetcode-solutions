@@ -206,6 +206,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/apsingh45/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/apsingh45/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0672-bulb-switcher-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
@@ -302,6 +303,7 @@
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0690-employee-importance](https://github.com/apsingh45/leetcode-solutions/tree/master/0690-employee-importance) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apsingh45/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -313,6 +315,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apsingh45/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0951-flip-equivalent-binary-trees](https://github.com/apsingh45/leetcode-solutions/tree/master/0951-flip-equivalent-binary-trees) |
@@ -322,6 +325,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/apsingh45/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/apsingh45/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/apsingh45/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0672-bulb-switcher-ii](https://github.com/apsingh45/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
