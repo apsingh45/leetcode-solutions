@@ -174,6 +174,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/apsingh45/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/apsingh45/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/apsingh45/leetcode-solutions/tree/master/0902-numbers-at-most-n-given-digit-set) |
 ## Dynamic Programming
@@ -447,4 +448,8 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apsingh45/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/apsingh45/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
