@@ -68,6 +68,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/apsingh45/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1600-throne-inheritance](https://github.com/apsingh45/leetcode-solutions/tree/master/1600-throne-inheritance) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/apsingh45/leetcode-solutions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/apsingh45/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/apsingh45/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/apsingh45/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -97,6 +98,7 @@
 | [1108-defanging-an-ip-address](https://github.com/apsingh45/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/apsingh45/leetcode-solutions/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1678-goal-parser-interpretation](https://github.com/apsingh45/leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/apsingh45/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/apsingh45/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/apsingh45/leetcode-solutions/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/apsingh45/leetcode-solutions/tree/master/1948-delete-duplicate-folders-in-system) |
